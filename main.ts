@@ -1,7 +1,7 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "6'0\" on my profile, 3.5 inches in real life. I bump into walls, eat cables, get stuck under the couch — but I always come home to my dock. Swipe right and I'll clean up after us.";
+const LINE = "6'0\" on my profile, 3.5 inches in real life. I bump into walls, chew cables, get stuck under the couch — but I always come home to my dock. Swipe right and I'll clean up after us.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
